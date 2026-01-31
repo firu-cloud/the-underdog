@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mortgage Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <section class="calculator">
+      <header class="calc-header">
+        <h2>Mortgage Calculator</h2>
+        <button class="clear-btn">Clear All</button>
+      </header>
+
+      <form>
+        <label>Mortgage Amount</label>
+        <div class="input-group">
+          <span class="prefix">£</span>
+          <input type="number" />
+        </div>
+
+        <div class="row">
+          <div>
+            <label>Mortgage Term</label>
+            <div class="input-group">
+              <input type="number" />
+              <span class="suffix">years</span>
+            </div>
+          </div>
+
+          <div>
+            <label>Interest Rate</label>
+            <div class="input-group">
+              <input type="number" />
+              <span class="suffix">%</span>
+            </div>
+          </div>
+        </div>
+
+        <label>Mortgage Type</label>
+        <div class="radio-group">
+          <label class="radio">
+            <input type="radio" name="type" checked />
+            Repayment
+          </label>
+
+          <label class="radio">
+            <input type="radio" name="type" />
+            Interest Only
+          </label>
+        </div>
+
+        <button type="button" class="calculate-btn">
+          Calculate Repayments
+        </button>
+      </form>
+    </section>
+
+    <section class="results">
+      <div class="results-content">
+        <h3>Results shown here</h3>
+        <p>
+          Complete the form and click “calculate repayments”
+          to see what your monthly repayments would be.
+        </p>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
